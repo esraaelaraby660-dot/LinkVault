@@ -7,6 +7,7 @@
 }
 @import "tailwindcss";
 :root{
+  --text-auth-second: #0F172A;
   --text-primary: #0F172B;  /*logo,header ,headercard  */
   --text-secondary: #62748E;  /* p,iconwithlink*/
   --text-elementsidebar: #45556C; 
@@ -15,18 +16,27 @@
   --bg-activesidebar: #FFFFFF;
   --bg-body: #FFFFFF;
   --bg-primary: #F8FAFC; /*bgSidebar, bgsearch*/
- --btn-primary-bg: #0F172B;
+  --btn-primary-bg: #0F172B;
   --btn-primary-text: #FFFFFF;
+  --auth-card-shadow: 0px 1px 2px -1px #0000000D, 0px 1px 3px 0px #0000000F;
+  --btn-auth-shadow: 0px 2px 4px -2px #0000000D, 0px 4px 6px -1px #00000014;
+  --auth-digit-shadow: 0px 1px 2px 0px #0000000F;
   --bg-auth-card: #FFFFFFF2;
+  --border-auth-card:#d1deee ;
   --text-label-auth: #45556C;
   --bg-input-auth: #FFFFFFCC;
   --border-input-auth: #E2E8F0;
   --bg-auth-badge: #EFF6FF;
   --border-auth-badge: #BFDBFE;
   --text-auth-badge: #1D4ED8;
-
+  --bg-auth-btn-link: #F1F5F9CC;
+  --border-auth-btn-link: #E2E8F0;
+  --text-auth-btn-link: #1D293D;
+  --text-auth-email-verify: #009E74;
+  
 }
 .dark{
+  --text-auth-second: #E2E8F0;
   --text-primary: #F1F5F9;
   --text-secondary: #90A1B9;
   --text-elementsidebar: #90A1B9;
@@ -37,25 +47,51 @@
   --bg-primary: #0F172B;
   --btn-primary-bg: #F1F5F9;
   --btn-primary-text: #0F172B;
+  --auth-card-shadow: 0px 1px 2px -1px #0000001A, 0px 1px 3px 0px #0000001A;
+  --btn-auth-shadow: 0px 2px 4px -2px #0000001A, 0px 4px 6px -1px #0000001A;
+  --auth-digit-shadow: 0px 1px 2px 0px #0000000D;
   --bg-auth-card: #0F172BF2;
+  --border-auth-card: #1D293D;
   --text-label-auth: #CAD5E2;
   --bg-input-auth: #1D293DCC;
   --border-input-auth: #314158;
   --bg-auth-badge: #16245666;
   --border-auth-badge: #1C398E80;
   --text-auth-badge: #8EC5FF;
+  --bg-auth-btn-link: #1D293DCC;
+  --border-auth-btn-link: #1D293D;
+  --text-auth-btn-link: #CAD5E2;
+  --text-auth-email-verify: #00D492;
+
 }
 @theme{
   --font-segoe: "Segoe UI Variable", sans-serif;
+  
   --radius-home: 8px;
   --radius-pages: 12px;
+  --radius-badges: 26843500px;
   --radius-auth-card: 16px;
   --text-h1-auth: 30px;
   --text-body: 14px;
   --text-caption: 12px;
-  --leading-19-5: 19.5;
-  --leading-16-5: 16.5;
-  --tracking-label-0-6: 0.6;
+  --leading-19-5: 19.5px;
+  --leading-16-5: 16.5px;
+  --leading-100: 100%;
+  --leading-22-75: 22.75px;
+  --tracking-label-0-6: 0.6px;
+  --tracking-h1-0-75: -0.75px;
+  /* --margin-auth-40: 40px; */
+  --padding-auth-60-86: 60.86px;
+  --padding-auth-82-88: 82.88px;
+  --padding-auth-141-47: 141.47px;
+  --padding-auth-card-32-8: 32.8px;
+  --padding-auth-input-11-6: 11.6px;
+  --padding-auth-input-12-8: 12.8px;
+  --padding-auth-badge-11-8: 11.8px;
+  --padding-auth-badge-3-8: 3.8px;
+  --padding-auth-btn-link-9-8: 9.8px;
+  --color-text-auth-second: var(--text-auth-second);
+  --color-text-auth-email-verify: var(--text-auth-email-verify);
   --color-text-primary: var(--text-primary);
   --color-text-secondary: var(--text-secondary);
   --color-text-elementsidebar: var(--text-elementsidebar);
@@ -66,11 +102,26 @@
   --color-bg-primary: var(--bg-primary);
   --color-btn-primary-bg: var(--btn-primary-bg);
   --color-btn-primary-text: var(--btn-primary-text);
+  --shadow-auth-card: var(--auth-card-shadow);
+  --shadow-btn-auth: var(--btn-auth-shadow);
+  --shadow-auth-digit: var(auth-digit-shadow);
   --color-bg-auth-card: var(--bg-auth-card);
+  --color-border-auth-card: var(--border-auth-card);
   --color-text-label-auth: var(--text-label-auth);
   --color-bg-input-auth: var(--bg-input-auth);
   --color-border-input-auth: var(--border-input-auth);
+  --color-placeholder-input-auth: #62748E;
   --color-bg-auth-badge: var(--bg-auth-badge);
   --color-border-auth-badge: var(--border-auth-badge);
   --color-text-auth-badge: var(--text-auth-badge);
+  --color-bg-auth-btn-link: var(--bg-auth-btn-link);
+  --color-border-auth-btn-link: var(--border-auth-btn-link);
+  --color-text-auth-btn-link: var(--text-auth-btn-link);
+
+}
+
+@layer base {
+  body {
+    font-family: var(--font-segoe);
+  }
 }

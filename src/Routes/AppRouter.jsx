@@ -5,17 +5,26 @@ import Login from './../pages/auth/Login';
 import Register from './../pages/auth/Register';
 import OTP from "../pages/auth/OTP";
 import ResetPassword from './../pages/auth/ResetPassword';
+import AuthLayout from "../layouts/AuthLayout";
 
 export default function AppRouter() {
   return (
     <>
       <Routes>
         <Route path="/" element={<Home/>} />
-        <Route path="forgetpassword" element={<ForgetPassword/>} />
-        <Route path="login" element={<Login/>} />
-        <Route path="register" element={<Register/>} />
-        <Route path="otp" element={<OTP/>} />
-        <Route path="resetpassword" element={<ResetPassword/>} />
+        <Route element={<AuthLayout marginy="lg:py-auth-141-47"/>}>
+        <Route path="/forgetpassword" element={<ForgetPassword/>} />
+        </Route>
+        <Route element={<AuthLayout/>}>
+          <Route path="/login" element={<Login/>} />
+          <Route path="/register" element={<Register/>} />
+        </Route>
+        <Route element={<AuthLayout marginy="lg:py-auth-82-88"/>}>
+          <Route path="/otp" element={<OTP/>} />
+        </Route>
+         <Route element={<AuthLayout marginy="lg:py-auth-60-86"/>}>
+          <Route path="/resetpassword" element={<ResetPassword/>} />
+         </Route>
       </Routes>
     </>
   )
