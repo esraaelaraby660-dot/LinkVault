@@ -12,17 +12,17 @@ export default function AppRouter() {
     <>
       <Routes>
         <Route path="/" element={<Home/>} />
-        <Route element={<AuthLayout marginy="lg:py-auth-141-47"/>}>
+        <Route element={<AuthLayout paddingy="lg:py-auth-141-47"/>}>
         <Route path="/forgetpassword" element={<ForgetPassword/>} />
         </Route>
         <Route element={<AuthLayout/>}>
           <Route path="/login" element={<Login/>} />
           <Route path="/register" element={<Register/>} />
         </Route>
-        <Route element={<AuthLayout marginy="lg:py-auth-82-88"/>}>
+        <Route element={<AuthLayout paddingy="lg:py-auth-82-88"/>}>
           <Route path="/otp" element={<OTP/>} />
         </Route>
-         <Route element={<AuthLayout marginy="lg:py-auth-60-86"/>}>
+         <Route element={<AuthLayout paddingy="lg:py-auth-60-86"/>}>
           <Route path="/resetpassword" element={<ResetPassword/>} />
          </Route>
       </Routes>
