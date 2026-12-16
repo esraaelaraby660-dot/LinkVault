@@ -6,12 +6,15 @@ import Register from './../pages/auth/Register';
 import OTP from "../pages/auth/OTP";
 import ResetPassword from './../pages/auth/ResetPassword';
 import AuthLayout from "../layouts/AuthLayout";
+import ProtectedRoutes from "../components/ui/ProtectedRoutes";
 
 export default function AppRouter() {
   return (
     <>
       <Routes>
-        <Route path="/" element={<Home/>} />
+       <Route element={<ProtectedRoutes/>}>
+         <Route path="/" element={<Home/>} />
+       </Route>
         <Route element={<AuthLayout paddingy="lg:py-auth-141-47"/>}>
         <Route path="/forgetpassword" element={<ForgetPassword/>} />
         </Route>
